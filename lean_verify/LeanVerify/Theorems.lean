@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms delphinus_sonar_discovery_reentrancy_blocked
+#print axioms delphinus_sonar_discovery_underpaid_rejected
+#print axioms delphinus_sonar_discovery_zero_owner_rejected
+#print axioms delphinus_sonar_discovery_mint_preserves_cap
+#print axioms delphinus_sonar_discovery_mint_conserves_supply_diff
+end LeanVerify
